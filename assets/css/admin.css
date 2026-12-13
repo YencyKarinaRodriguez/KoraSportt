@@ -1,0 +1,463 @@
+
+:root {
+    --dorado: #C5A253;
+    --esmeralda: #A8C9B7;
+    --verde-oscuro: #29332F;
+    --fondo: #F5F7F5;
+    --blanco: #FFFFFF;
+    --texto: #34413A;
+    --gris: #89948D;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--texto);
+}
+
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =========================================
+   MENÚ LATERAL
+========================================= */
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: var(--verde-oscuro);
+    color: white;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+/* LOGO Y NOMBRE KORA SPORT */
+
+.sidebar .brand {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 8px 5px 35px;
+    width: 100%;
+    min-height: 45px;
+}
+
+.sidebar .brand-icon {
+    width: 70px;
+    height: 70px;
+    min-width: 70px;
+    max-width: 70px;
+    flex: 0 0 70px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+}
+
+.sidebar .brand-icon img {
+    width: 70px;
+    height: 70px;
+    min-width: 70px;
+    max-width: 70px;    
+    min-height: 70px;
+    max-height: 70px;
+    object-fit: cover;
+    display: block;
+    border-radius: 50%;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.brand-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.brand h4 {
+    font-size: 15px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.brand small {
+    color: #C7D1CB;
+    font-size: 10px;
+}
+
+/* MENÚ */
+
+.menu-label {
+    font-size: 10px;
+    color: #AAB6AF;
+    letter-spacing: 1.5px;
+    margin: 5px 10px 15px;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-link {
+    color: #D8E0DB;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 14px;
+    border-radius: 9px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: var(--esmeralda);
+    color: var(--verde-oscuro);
+}
+
+.nav-link i {
+    font-size: 18px;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding: 20px 5px 0;
+    color: #C7D1CB;
+    font-size: 12px;
+    display: flex;
+    gap: 9px;
+}
+
+/* =========================================
+   CONTENIDO PRINCIPAL
+========================================= */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    height: 85px;
+    background: white;
+    padding: 15px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #E9EEEA;
+}
+
+.topbar h5 {
+    font-size: 17px;
+    margin: 0 0 4px;
+}
+
+.topbar small {
+    color: var(--gris);
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.user-profile i {
+    font-size: 28px;
+    color: var(--dorado);
+}
+
+/* =========================================
+   PANEL PRINCIPAL
+========================================= */
+
+.dashboard {
+    padding: 30px 35px;
+}
+
+.welcome-card {
+    background: linear-gradient(115deg, #29332F, #456B59);
+    color: white;
+    padding: 32px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.welcome-tag {
+    color: #E3C77F;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.welcome-card h2 {
+    font-size: 27px;
+    margin: 12px 0 8px;
+}
+
+.welcome-card p {
+    color: #E0E9E3;
+    font-size: 14px;
+    margin: 0;
+}
+
+.welcome-icon {
+    font-size: 75px;
+    color: #C5A253;
+    opacity: 0.9;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h4 {
+    font-size: 19px;
+    font-weight: 650;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: var(--gris);
+    margin: 5px 0 0;
+}
+
+/* =========================================
+   TARJETAS DE ESTADÍSTICAS
+========================================= */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #E9EEEA;
+    border-radius: 13px;
+    padding: 22px 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.025);
+}
+
+.stat-icon {
+    width: 47px;
+    height: 47px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.stat-icon.gold {
+    background: #F5EBD3;
+    color: #A88434;
+}
+
+.stat-icon.green {
+    background: #DDECE3;
+    color: #47765E;
+}
+
+.stat-icon.dark {
+    background: #E8EDEA;
+    color: #344D40;
+}
+
+.stat-card span {
+    color: var(--gris);
+    font-size: 11px;
+}
+
+.stat-card h3 {
+    font-size: 23px;
+    margin: 5px 0 0;
+    font-weight: 700;
+}
+
+/* =========================================
+   INFORMACIÓN
+========================================= */
+
+.info-card {
+    background: white;
+    border: 1px solid #E9EEEA;
+    border-radius: 13px;
+    padding: 23px;
+    margin-top: 30px;
+}
+
+.info-title {
+    font-weight: 650;
+    margin-bottom: 12px;
+}
+
+.info-title i {
+    color: var(--dorado);
+    margin-right: 7px;
+}
+
+.info-card p {
+    font-size: 13px;
+    color: var(--gris);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.dashboard-footer {
+    text-align: center;
+    color: var(--gris);
+    font-size: 11px;
+    padding: 30px 0 10px;
+}
+
+/* =========================================
+   ADAPTACIÓN A TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* =========================================
+   ADAPTACIÓN A CELULARES
+========================================= */
+
+@media (max-width: 650px) {
+
+    .app-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        padding: 15px;
+    }
+
+    .brand {
+        padding-bottom: 15px;
+    }
+
+    .nav-menu {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .menu-label,
+    .sidebar-footer {
+        display: none;
+    }
+
+    .nav-link {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .topbar {
+        height: auto;
+        padding: 18px;
+    }
+
+    .dashboard {
+        padding: 20px 15px;
+    }
+
+    .welcome-card {
+        padding: 23px 18px;
+    }
+
+    .welcome-card h2 {
+        font-size: 22px;
+    }
+
+    .welcome-card p {
+        font-size: 12px;
+    }
+
+    .welcome-icon {
+        font-size: 45px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   ESTILOS QUE ANTES ESTABAN EN LÍNEA (style="...")
+========================================= */
+
+.sidebar .brand-icon img.logo-panel {
+    width: 28px;
+    height: 28px;
+    max-width: 28px;
+    max-height: 28px;
+    object-fit: contain;
+}
+
+.miniatura-tabla {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.miniatura-formulario {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+.foto-detalle {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.icono-resumen-venta {
+    background-color: #e8f3ed;
+    color: #29332F;
+}
+
+.icono-resumen-total {
+    background-color: #f8f0df;
+    color: #C5A253;
+}
+
+.icono-vacio {
+    font-size: 40px;
+}
+
+.w-40 {
+    width: 40%;
+}

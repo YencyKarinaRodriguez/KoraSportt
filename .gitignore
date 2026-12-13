@@ -1,0 +1,6 @@
+# Fotografías que suben los usuarios (se conservan las de demostración)
+/uploads/productos/*
+!/uploads/productos/.gitkeep
+
+# Capturas generadas por la prueba en navegador
+/tests/e2e/capturas/

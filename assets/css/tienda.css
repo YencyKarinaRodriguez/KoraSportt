@@ -1,0 +1,369 @@
+/* =====================================================================
+   KORA SPORT - Estilos de la tienda virtual
+   (antes estaban repetidos dentro de cada página en etiquetas <style>)
+   ===================================================================== */
+
+:root {
+    --verde: #29332F;
+    --verde-hover: #3D5148;
+    --dorado: #C5A253;
+    --fondo: #F5F7F5;
+    --precio: #657D68;
+}
+
+body {
+    background: var(--fondo);
+    font-family: Arial, sans-serif;
+    color: var(--verde);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* ---------- Menú superior ---------- */
+
+.navbar {
+    background: var(--verde);
+    padding: 16px 0;
+}
+
+.marca {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.marca:hover {
+    color: white;
+}
+
+.marca span {
+    color: var(--dorado);
+}
+
+.navbar .nav-link {
+    color: white !important;
+}
+
+.contador-carrito {
+    background: var(--dorado);
+    color: var(--verde);
+    border-radius: 50%;
+    padding: 2px 7px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-left: 3px;
+}
+
+/* ---------- Pie de página ---------- */
+
+footer {
+    background: var(--verde);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+/* ---------- Botones de la marca ---------- */
+
+.btn-kora {
+    background: var(--verde);
+    color: white;
+    border: 1px solid var(--verde);
+}
+
+.btn-kora:hover {
+    background: var(--verde-hover);
+    border-color: var(--verde-hover);
+    color: white;
+}
+
+.btn-whatsapp {
+    background: #25D366;
+    color: white;
+    border: none;
+}
+
+.btn-whatsapp:hover {
+    background: #1DA851;
+    color: white;
+}
+
+/* ---------- Catálogo (index.php) ---------- */
+
+.portada {
+    background: linear-gradient(120deg, #29332F, #53665B);
+    color: white;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.portada h1 {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.portada p {
+    color: #e5e5e5;
+    font-size: 17px;
+}
+
+.titulo-seccion {
+    font-weight: bold;
+    color: var(--verde);
+}
+
+.producto-card {
+    background: white;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+}
+
+.producto-imagen {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    background: #eeeeee;
+}
+
+.carrusel-producto {
+    position: relative;
+    background: #eeeeee;
+}
+
+.carrusel-producto .carousel-control-prev,
+.carrusel-producto .carousel-control-next {
+    width: 12%;
+    opacity: 0.9;
+}
+
+.carrusel-producto .carousel-control-prev-icon,
+.carrusel-producto .carousel-control-next-icon,
+.carrusel-detalle .carousel-control-prev-icon,
+.carrusel-detalle .carousel-control-next-icon {
+    background-color: var(--verde);
+    border-radius: 50%;
+    padding: 17px;
+    background-size: 60%;
+}
+
+.producto-nombre {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.producto-precio {
+    color: var(--precio);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.referencia {
+    color: #888;
+    font-size: 13px;
+}
+
+.btn-ver {
+    background: var(--verde);
+    color: white;
+    border-radius: 7px;
+    padding: 9px;
+    width: 100%;
+}
+
+.btn-ver:hover {
+    background: var(--dorado);
+    color: white;
+}
+
+.sin-stock {
+    color: #dc3545;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ---------- Detalle de producto (ver.php) ---------- */
+
+.contenedor-producto,
+.contenedor {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 35px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.imagen-producto {
+    width: 100%;
+    height: 420px;
+    object-fit: contain;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+.nombre-producto {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.precio-producto {
+    font-size: 28px;
+    color: var(--precio);
+    font-weight: bold;
+}
+
+.titulo-dato {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.selector {
+    max-width: 250px;
+}
+
+.btn-carrito {
+    background: var(--verde);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.btn-carrito:hover {
+    background: var(--dorado);
+    color: white;
+}
+
+.btn-volver-tienda {
+    display: inline-block;
+    color: var(--verde);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.btn-volver-tienda:hover {
+    color: var(--dorado);
+}
+
+/* ---------- Carrito y compra ---------- */
+
+.imagen-carrito {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.total {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--precio);
+}
+
+.dato {
+    background: var(--fondo);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.icono-confirmacion {
+    font-size: 65px;
+}
+
+.columna-talla {
+    min-width: 150px;
+}
+
+.columna-cantidad {
+    min-width: 110px;
+}
+
+.columna-accion {
+    min-width: 130px;
+}
+
+/* ---------- Inicio de sesión y registro ---------- */
+
+.tarjeta-cuenta {
+    margin: 45px auto;
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, .08);
+}
+
+.tarjeta-login {
+    max-width: 460px;
+}
+
+.tarjeta-registro {
+    max-width: 560px;
+}
+
+.campo-password {
+    position: relative;
+}
+
+.campo-password input {
+    padding-right: 48px;
+}
+
+.btn-ver-password {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 45px;
+    border: none;
+    background: transparent;
+    color: #555;
+}
+
+.requisitos {
+    background: var(--fondo);
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.requisito {
+    margin-bottom: 5px;
+    color: #dc3545;
+}
+
+.requisito.cumplido {
+    color: #198754;
+}
+
+.requisito:last-child {
+    margin-bottom: 0;
+}
+
+/* ---------- Celulares ---------- */
+
+@media (max-width: 768px) {
+    .imagen-producto {
+        height: 300px;
+    }
+
+    .nombre-producto {
+        font-size: 24px;
+    }
+}

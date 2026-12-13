@@ -1,0 +1,7 @@
+# Evita que se listen las carpetas en el navegador
+Options -Indexes
+
+# Archivos internos de la raíz
+<FilesMatch "^(bootstrap\.php)$">
+    Require all denied
+</FilesMatch>
